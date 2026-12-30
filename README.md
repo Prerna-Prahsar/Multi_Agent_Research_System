@@ -16,7 +16,8 @@
 <br />
 
 <!-- Save your UI screenshot as assets/preview.png or drag-and-drop it directly into GitHub's README editor -->
-<img src="<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/e304dfb7-869a-4d5b-88ad-2bc8e60b8266" />
+<img src="<img width="1846" height="893" alt="Screenshot 2026-12-30 125732" src="https://github.com/user-attachments/assets/ff8cbf93-15de-4686-b805-f24645746a07" />
+>
 " alt="ResearchMind Streamlit Interface" width="100%" />
 
 </div>
