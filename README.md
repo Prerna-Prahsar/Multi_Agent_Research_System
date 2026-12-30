@@ -16,7 +16,7 @@
 <br />
 
 <!-- Save your UI screenshot as assets/preview.png or drag-and-drop it directly into GitHub's README editor -->
-<img src="assets/preview.png" alt="ResearchMind Streamlit Interface" width="100%" />
+<img src="yaha image ghusa" alt="ResearchMind Streamlit Interface" width="100%" />
 
 </div>
 
